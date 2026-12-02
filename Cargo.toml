@@ -34,9 +34,9 @@ rustpython-doc = { git = "https://github.com/RustPython/__doc__", tag = "0.3.0",
 
 rustpython-literal = { version = "0.4.0" }
 rustpython-parser-core = { version = "0.4.0" }
-rustpython-parser = { version = "0.4.0" }
-rustpython-ast = { version = "0.4.0" }
-rustpython-format= { version = "0.4.0" }
+rustpython-parser = { version = "0.4.0", default-features = false, features = ["location", "num-bigint"] }
+rustpython-ast = { version = "0.4.0", default-features = false, features = ["location", "num-bigint"] }
+rustpython-format= { version = "0.4.0", default-features = false, features = ["num-bigint"] }
 # rustpython-literal = { git = "https://github.com/RustPython/Parser.git", version = "0.4.0", rev = "00d2f1d1a7522ef9c85c10dfa5f0bb7178dee655" }
 # rustpython-parser-core = { git = "https://github.com/RustPython/Parser.git", version = "0.4.0", rev = "00d2f1d1a7522ef9c85c10dfa5f0bb7178dee655" }
 # rustpython-parser = { git = "https://github.com/RustPython/Parser.git", version = "0.4.0", rev = "00d2f1d1a7522ef9c85c10dfa5f0bb7178dee655" }
