@@ -2021,6 +2021,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "rustpython-bigint-malachite"
+version = "0.4.0"
+
+[[package]]
 name = "rustpython-codegen"
 version = "0.4.0"
 dependencies = [
