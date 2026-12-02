@@ -15,10 +15,10 @@ use crate::{
     VirtualMachine,
 };
 use crossbeam_utils::atomic::AtomicCell;
-use malachite_bigint::{BigInt, Sign};
 use num_integer::Integer;
 use num_traits::{One, Signed, ToPrimitive, Zero};
 use once_cell::sync::Lazy;
+use rustpython_bigint::{BigInt, Sign};
 use std::cmp::max;
 
 // Search flag passed to iter_search

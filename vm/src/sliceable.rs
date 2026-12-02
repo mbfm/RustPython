@@ -3,8 +3,8 @@ use crate::{
     builtins::{int::PyInt, slice::PySlice},
     PyObject, PyResult, VirtualMachine,
 };
-use malachite_bigint::BigInt;
 use num_traits::{Signed, ToPrimitive};
+use rustpython_bigint::BigInt;
 use std::ops::Range;
 
 pub trait SliceableSequenceMutOp

@@ -17,8 +17,8 @@ use crate::{
 };
 use bstr::ByteSlice;
 use itertools::Itertools;
-use malachite_bigint::BigInt;
 use num_traits::ToPrimitive;
+use rustpython_bigint::BigInt;
 
 #[derive(Debug, Default, Clone)]
 pub struct PyBytesInner {

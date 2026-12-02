@@ -24,6 +24,7 @@ parser = ["rustpython-parser", "ast"]
 serde = ["dep:serde"]
 
 [dependencies]
+rustpython-bigint = { workspace = true }
 rustpython-compiler = { workspace = true, optional = true }
 rustpython-codegen = { workspace = true, optional = true }
 rustpython-common = { workspace = true }
@@ -54,7 +55,6 @@ is-macro = { workspace = true }
 libc = { workspace = true }
 log = { workspace = true }
 nix = { workspace = true }
-malachite-bigint = { workspace = true }
 num-complex = { workspace = true }
 num-integer = { workspace = true }
 num-traits = { workspace = true }

@@ -22,8 +22,8 @@ mod decl {
         VirtualMachine,
     };
     use crossbeam_utils::atomic::AtomicCell;
-    use malachite_bigint::BigInt;
     use num_traits::One;
+    use rustpython_bigint::BigInt;
 
     use num_traits::{Signed, ToPrimitive};
     use std::fmt;

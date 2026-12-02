@@ -8,8 +8,8 @@ mod math {
         identifier, PyObject, PyObjectRef, PyRef, PyResult, VirtualMachine,
     };
     use itertools::Itertools;
-    use malachite_bigint::BigInt;
     use num_traits::{One, Signed, Zero};
+    use rustpython_bigint::BigInt;
     use rustpython_common::{float_ops, int::true_div};
     use std::cmp::Ordering;
 

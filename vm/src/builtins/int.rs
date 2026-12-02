@@ -17,9 +17,9 @@ use crate::{
     AsObject, Context, Py, PyObject, PyObjectRef, PyPayload, PyRef, PyRefExact, PyResult,
     TryFromBorrowedObject, VirtualMachine,
 };
-use malachite_bigint::{BigInt, Sign};
 use num_integer::Integer;
 use num_traits::{One, Pow, PrimInt, Signed, ToPrimitive, Zero};
+use rustpython_bigint::{BigInt, Sign};
 use rustpython_format::FormatSpec;
 use std::fmt;
 use std::ops::{Neg, Not};

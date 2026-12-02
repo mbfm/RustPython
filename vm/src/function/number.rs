@@ -1,8 +1,8 @@
 use super::argument::OptionalArg;
 use crate::{builtins::PyIntRef, AsObject, PyObjectRef, PyResult, TryFromObject, VirtualMachine};
-use malachite_bigint::BigInt;
 use num_complex::Complex64;
 use num_traits::PrimInt;
+use rustpython_bigint::BigInt;
 use std::ops::Deref;
 
 /// A Python complex-like object.

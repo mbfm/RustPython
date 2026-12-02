@@ -10,8 +10,8 @@ use crate::{
     types::{Constructor, IterNext, Iterable, SelfIter},
     AsObject, Context, Py, PyObjectRef, PyPayload, PyResult, VirtualMachine,
 };
-use malachite_bigint::BigInt;
 use num_traits::Zero;
+use rustpython_bigint::BigInt;
 
 #[pyclass(module = false, name = "enumerate", traverse)]
 #[derive(Debug)]

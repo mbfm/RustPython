@@ -8,11 +8,11 @@ repository = "https://github.com/RustPython/RustPython"
 license = "MIT"
 
 [dependencies]
+rustpython-bigint = { workspace = true }
 rustpython-parser-core = { workspace = true, features=["location"] }
 
 bitflags = { workspace = true }
 itertools = { workspace = true }
-malachite-bigint = { workspace = true }
 num-complex = { workspace = true }
 serde = { version = "1.0.133", optional = true, default-features = false, features = ["derive"] }
 

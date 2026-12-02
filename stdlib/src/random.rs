@@ -11,9 +11,9 @@ mod _random {
         types::Constructor,
         PyObjectRef, PyPayload, PyResult, VirtualMachine,
     };
-    use malachite_bigint::{BigInt, BigUint, Sign};
     use num_traits::{Signed, Zero};
     use rand::{rngs::StdRng, RngCore, SeedableRng};
+    use rustpython_bigint::{BigInt, BigUint, Sign};
 
     #[derive(Debug)]
     enum PyRng {

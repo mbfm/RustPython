@@ -1,5 +1,5 @@
-use malachite_bigint::BigInt;
 use num_traits::ToPrimitive;
+use rustpython_bigint::BigInt;
 use siphasher::sip::SipHasher24;
 use std::hash::{BuildHasher, Hash, Hasher};
 

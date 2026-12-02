@@ -2023,6 +2023,12 @@ dependencies = [
 [[package]]
 name = "rustpython-bigint-malachite"
 version = "0.4.0"
+dependencies = [
+ "malachite-base",
+ "malachite-bigint",
+ "malachite-q",
+ "num-traits",
+]
 
 [[package]]
 name = "rustpython-codegen"
@@ -2053,15 +2059,13 @@ dependencies = [
  "itertools 0.11.0",
  "libc",
  "lock_api",
- "malachite-base",
- "malachite-bigint",
- "malachite-q",
  "num-complex",
  "num-traits",
  "once_cell",
  "parking_lot",
  "radium",
  "rand",
+ "rustpython-bigint-malachite",
  "rustpython-format",
  "siphasher",
  "volatile",
@@ -2085,8 +2089,8 @@ dependencies = [
  "bitflags 2.5.0",
  "itertools 0.11.0",
  "lz4_flex",
- "malachite-bigint",
  "num-complex",
+ "rustpython-bigint-malachite",
  "rustpython-parser-core",
  "serde",
 ]
@@ -2257,7 +2261,6 @@ dependencies = [
  "libsqlite3-sys",
  "libz-sys",
  "mac_address",
- "malachite-bigint",
  "md-5",
  "memchr",
  "memmap2",
@@ -2277,6 +2280,7 @@ dependencies = [
  "puruspe",
  "rand",
  "rand_core",
+ "rustpython-bigint-malachite",
  "rustpython-common",
  "rustpython-derive",
  "rustpython-vm",
@@ -2330,7 +2334,6 @@ dependencies = [
  "junction",
  "libc",
  "log",
- "malachite-bigint",
  "memchr",
  "memoffset 0.9.1",
  "nix 0.27.1",
@@ -2347,6 +2350,7 @@ dependencies = [
  "result-like",
  "rustc_version",
  "rustpython-ast",
+ "rustpython-bigint-malachite",
  "rustpython-codegen",
  "rustpython-common",
  "rustpython-compiler",

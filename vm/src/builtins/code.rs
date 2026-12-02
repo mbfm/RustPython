@@ -14,8 +14,8 @@ use crate::{
     types::Representable,
     AsObject, Context, Py, PyObject, PyObjectRef, PyPayload, PyResult, VirtualMachine,
 };
-use malachite_bigint::BigInt;
 use num_traits::Zero;
+use rustpython_bigint::BigInt;
 use std::{borrow::Borrow, fmt, ops::Deref};
 
 #[derive(FromArgs)]

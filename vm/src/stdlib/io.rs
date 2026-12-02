@@ -131,8 +131,8 @@ mod _io {
     };
     use bstr::ByteSlice;
     use crossbeam_utils::atomic::AtomicCell;
-    use malachite_bigint::{BigInt, BigUint};
     use num_traits::ToPrimitive;
+    use rustpython_bigint::{BigInt, BigUint};
     use std::{
         io::{self, prelude::*, Cursor, SeekFrom},
         ops::Range,

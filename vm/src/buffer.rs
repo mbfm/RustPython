@@ -7,8 +7,8 @@ use crate::{
 };
 use half::f16;
 use itertools::Itertools;
-use malachite_bigint::BigInt;
 use num_traits::{PrimInt, ToPrimitive};
+use rustpython_bigint::BigInt;
 use std::{fmt, iter::Peekable, mem, os::raw};
 
 type PackFunc = fn(&VirtualMachine, PyObjectRef, &mut [u8]) -> PyResult<()>;

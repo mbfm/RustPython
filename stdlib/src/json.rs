@@ -12,7 +12,7 @@ mod _json {
         types::{Callable, Constructor},
         AsObject, Py, PyObjectRef, PyPayload, PyResult, VirtualMachine,
     };
-    use malachite_bigint::BigInt;
+    use rustpython_bigint::BigInt;
     use std::str::FromStr;
 
     #[pyattr(name = "make_scanner")]

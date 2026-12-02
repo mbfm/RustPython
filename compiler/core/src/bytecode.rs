@@ -3,8 +3,8 @@
 
 use bitflags::bitflags;
 use itertools::Itertools;
-use malachite_bigint::BigInt;
 use num_complex::Complex64;
+use rustpython_bigint::BigInt;
 use rustpython_parser_core::source_code::{OneIndexed, SourceLocation};
 use std::marker::PhantomData;
 use std::{collections::BTreeSet, fmt, hash, mem};

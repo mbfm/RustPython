@@ -1,6 +1,6 @@
 use crate::bytecode::*;
-use malachite_bigint::{BigInt, Sign};
 use num_complex::Complex64;
+use rustpython_bigint::{BigInt, Sign};
 use rustpython_parser_core::source_code::{OneIndexed, SourceLocation};
 use std::convert::Infallible;
 
