@@ -27,3 +27,7 @@ insta = { workspace = true }
 
 [lints]
 workspace = true
+
+[features]
+num-bigint = ["rustpython-ast/num-bigint", "rustpython-compiler-core/num-bigint", "rustpython-parser/num-bigint"]
+malachite-bigint = ["rustpython-ast/malachite-bigint", "rustpython-compiler-core/malachite-bigint", "rustpython-parser/malachite-bigint"]

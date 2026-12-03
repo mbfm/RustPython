@@ -7,3 +7,7 @@ edition = "2021"
 rustpython-vm = { path = "../../vm", default-features = false }
 
 [workspace]
+
+[features]
+num-bigint = ["rustpython-vm/num-bigint"]
+malachite-bigint = ["rustpython-vm/malachite-bigint"]

@@ -24,3 +24,7 @@ textwrap = { version = "0.15.0", default-features = false }
 
 [lints]
 workspace = true
+
+[features]
+num-bigint = ["rustpython-compiler-core/num-bigint"]
+malachite-bigint = ["rustpython-compiler-core/malachite-bigint"]

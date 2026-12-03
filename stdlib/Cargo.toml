@@ -10,6 +10,9 @@ edition = "2021"
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [features]
+num-bigint = ["rustpython-bigint/num-bigint", "rustpython-derive/num-bigint", "rustpython-vm/num-bigint", "rustpython-common/num-bigint"]
+malachite-bigint = ["rustpython-bigint/malachite-bigint", "rustpython-derive/malachite-bigint", "rustpython-vm/malachite-bigint", "rustpython-common/malachite-bigint"]
+
 default = ["compiler"]
 compiler = ["rustpython-vm/compiler"]
 threading = ["rustpython-common/threading", "rustpython-vm/threading"]

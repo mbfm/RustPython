@@ -20,3 +20,7 @@ lz4_flex = "0.11"
 
 [lints]
 workspace = true
+
+[features]
+num-bigint = ["rustpython-bigint/num-bigint"]
+malachite-bigint = ["rustpython-bigint/malachite-bigint"]

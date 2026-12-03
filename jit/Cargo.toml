@@ -34,3 +34,7 @@ path = "tests/lib.rs"
 
 [lints]
 workspace = true
+
+[features]
+num-bigint = ["rustpython-compiler-core/num-bigint", "rustpython-derive/num-bigint"]
+malachite-bigint = ["rustpython-compiler-core/malachite-bigint", "rustpython-derive/malachite-bigint"]

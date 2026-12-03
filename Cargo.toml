@@ -17,7 +17,7 @@ members = [
 ]
 
 [workspace.dependencies]
-rustpython-bigint = { path = "bigint", version = "0.4.0" }
+rustpython-bigint = { default-features = false, path = "bigint", version = "0.4.0" }
 rustpython-compiler-core = { path = "compiler/core", version = "0.4.0" }
 rustpython-compiler = { path = "compiler", version = "0.4.0" }
 rustpython-codegen = { path = "compiler/codegen", version = "0.4.0" }
@@ -33,9 +33,9 @@ rustpython-doc = { git = "https://github.com/RustPython/__doc__", tag = "0.3.0",
 
 rustpython-literal = { version = "0.4.0" }
 rustpython-parser-core = { version = "0.4.0" }
-rustpython-parser = { version = "0.4.0", default-features = false, features = ["location", "num-bigint"] }
-rustpython-ast = { version = "0.4.0", default-features = false, features = ["location", "num-bigint"] }
-rustpython-format= { version = "0.4.0", default-features = false, features = ["num-bigint"] }
+rustpython-parser = { version = "0.4.0", default-features = false, features = ["location"] }
+rustpython-ast = { version = "0.4.0", default-features = false, features = ["location"] }
+rustpython-format= { version = "0.4.0", default-features = false }
 # rustpython-literal = { git = "https://github.com/RustPython/Parser.git", version = "0.4.0", rev = "00d2f1d1a7522ef9c85c10dfa5f0bb7178dee655" }
 # rustpython-parser-core = { git = "https://github.com/RustPython/Parser.git", version = "0.4.0", rev = "00d2f1d1a7522ef9c85c10dfa5f0bb7178dee655" }
 # rustpython-parser = { git = "https://github.com/RustPython/Parser.git", version = "0.4.0", rev = "00d2f1d1a7522ef9c85c10dfa5f0bb7178dee655" }
@@ -70,6 +70,10 @@ memchr = "2.7.2"
 num-complex = "0.4.0"
 num-integer = "0.1.44"
 num-traits = "0.2"
+num-bigint = "0.4.6"
+num-rational = "0.4.2"
+malachite-bigint = "0.2.3"
+malachite = "0.4.22"
 num_enum = "0.7"
 once_cell = "1.19.0"
 parking_lot = "0.12.1"
@@ -87,7 +91,10 @@ widestring = "1.1.0"
 windows-sys = "0.52.0"
 
 [features]
-default = ["threading", "stdlib", "zlib", "importlib"]
+num-bigint = ["rustpython-compiler/num-bigint", "rustpython-pylib?/num-bigint", "rustpython-stdlib?/num-bigint", "rustpython-vm/num-bigint", "rustpython-parser/num-bigint"]
+malachite-bigint = ["rustpython-compiler/malachite-bigint", "rustpython-pylib?/malachite-bigint", "rustpython-stdlib?/malachite-bigint", "rustpython-vm/malachite-bigint", "rustpython-parser/malachite-bigint"]
+
+default = ["malachite-bigint", "threading", "stdlib", "zlib", "importlib"]
 importlib = ["rustpython-vm/importlib"]
 encodings = ["rustpython-vm/encodings"]
 stdlib = ["rustpython-stdlib", "rustpython-pylib", "encodings"]

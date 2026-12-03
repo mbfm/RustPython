@@ -9,3 +9,7 @@ rustpython-vm = { path = "../../vm", default-features = false, features = ["free
 rustpython-pylib = { path = "../../pylib", default-features = false, features = ["freeze-stdlib"] }
 
 [workspace]
+
+[features]
+num-bigint = ["rustpython-vm/num-bigint", "rustpython-pylib/num-bigint"]
+malachite-bigint = ["rustpython-vm/malachite-bigint", "rustpython-pylib/malachite-bigint"]

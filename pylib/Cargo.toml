@@ -9,6 +9,9 @@ edition = "2021"
 include = ["Cargo.toml", "src/**/*.rs", "Lib/", "!Lib/**/test/", "!Lib/**/*.pyc"]
 
 [features]
+num-bigint = ["rustpython-compiler-core/num-bigint", "rustpython-derive/num-bigint"]
+malachite-bigint = ["rustpython-compiler-core/malachite-bigint", "rustpython-derive/malachite-bigint"]
+
 freeze-stdlib = []
 
 [dependencies]

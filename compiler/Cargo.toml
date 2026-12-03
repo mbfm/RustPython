@@ -14,3 +14,7 @@ rustpython-parser = { workspace = true }
 
 [lints]
 workspace = true
+
+[features]
+num-bigint = ["rustpython-codegen/num-bigint", "rustpython-compiler-core/num-bigint", "rustpython-parser/num-bigint"]
+malachite-bigint = ["rustpython-codegen/malachite-bigint", "rustpython-compiler-core/malachite-bigint", "rustpython-parser/malachite-bigint"]
