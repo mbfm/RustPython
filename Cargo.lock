@@ -1954,7 +1954,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "rustpython-bigint-malachite"
+name = "rustpython-bigint"
 version = "0.4.0"
 dependencies = [
  "num-bigint",
@@ -1997,7 +1997,7 @@ dependencies = [
  "parking_lot",
  "radium",
  "rand",
- "rustpython-bigint-malachite",
+ "rustpython-bigint",
  "rustpython-format",
  "siphasher",
  "volatile",
@@ -2022,7 +2022,7 @@ dependencies = [
  "itertools 0.11.0",
  "lz4_flex",
  "num-complex",
- "rustpython-bigint-malachite",
+ "rustpython-bigint",
  "rustpython-parser-core",
  "serde",
 ]
@@ -2212,7 +2212,7 @@ dependencies = [
  "puruspe",
  "rand",
  "rand_core",
- "rustpython-bigint-malachite",
+ "rustpython-bigint",
  "rustpython-common",
  "rustpython-derive",
  "rustpython-vm",
@@ -2282,7 +2282,7 @@ dependencies = [
  "result-like",
  "rustc_version",
  "rustpython-ast",
- "rustpython-bigint-malachite",
+ "rustpython-bigint",
  "rustpython-codegen",
  "rustpython-common",
  "rustpython-compiler",

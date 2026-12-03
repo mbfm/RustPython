@@ -12,13 +12,12 @@ include = ["LICENSE", "Cargo.toml", "src/**/*.rs"]
 [workspace]
 resolver = "2"
 members = [
-    "compiler", "compiler/core", "compiler/codegen",
-    "bigint/malachite",
+    "compiler", "compiler/core", "compiler/codegen", "bigint",
     ".", "common", "derive", "jit", "vm", "vm/sre_engine", "pylib", "stdlib", "wasm/lib", "derive-impl",
 ]
 
 [workspace.dependencies]
-rustpython-bigint = { package = "rustpython-bigint-malachite", path = "bigint/malachite", version = "0.4.0" }
+rustpython-bigint = { path = "bigint", version = "0.4.0" }
 rustpython-compiler-core = { path = "compiler/core", version = "0.4.0" }
 rustpython-compiler = { path = "compiler", version = "0.4.0" }
 rustpython-codegen = { path = "compiler/codegen", version = "0.4.0" }
