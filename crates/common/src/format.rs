@@ -2,10 +2,10 @@
 use core::ops::Deref;
 use core::{cmp, str::FromStr};
 use malachite_base::num::basic::floats::PrimitiveFloat;
-use malachite_bigint::{BigInt, Sign};
 use num_complex::Complex64;
 use num_traits::FromPrimitive;
 use num_traits::{Signed, cast::ToPrimitive};
+use rustpython_bigint::{BigInt, Sign};
 use rustpython_literal::float;
 use rustpython_literal::format::Case;
 

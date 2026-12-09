@@ -1,6 +1,6 @@
-use malachite_bigint::{BigInt, BigUint, Sign};
 use malachite_q::Rational;
 use num_traits::{One, Zero};
+use rustpython_bigint::{BigInt, BigUint, Sign};
 
 pub use rustpython_literal::float::{bigint_to_finite_float, true_div};
 

@@ -48,7 +48,7 @@ getrandom = { workspace = true }
 itertools = { workspace = true }
 libc = { workspace = true }
 libz-rs-sys = { workspace = true, optional = true }
-malachite-bigint = { workspace = true }
+rustpython-bigint = { workspace = true }
 malachite-q = { workspace = true }
 malachite-base = { workspace = true }
 md-5 = { workspace = true, optional = true }

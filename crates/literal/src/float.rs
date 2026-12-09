@@ -3,9 +3,9 @@ use alloc::borrow::ToOwned;
 use alloc::format;
 use alloc::string::{String, ToString};
 use malachite_base::{num::conversion::traits::RoundingInto, rounding_modes::RoundingMode};
-use malachite_bigint::{BigInt, Sign};
 use malachite_q::Rational;
 use num_traits::Zero;
+use rustpython_bigint::{BigInt, Sign};
 
 /// Convert an integer to a finite float, or return None when it overflows.
 #[inline(always)]
