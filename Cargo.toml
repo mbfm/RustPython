@@ -183,6 +183,7 @@ repository = "https://github.com/RustPython/RustPython"
 license = "MIT"
 
 [workspace.dependencies]
+rustpython-bigint = { path = "crates/bigint", version = "0.4.0" }
 rustpython-capi = { path = "crates/capi", version = "0.6.1" }
 rustpython-compiler-core = { path = "crates/compiler-core", version = "0.6.1" }
 rustpython-compiler = { path = "crates/compiler", version = "0.6.1" }
@@ -226,6 +227,7 @@ cranelift-jit = "0.138.0"
 cranelift-module = "0.138.0"
 crc32fast = "1.3.2"
 criterion = { package = "codspeed-criterion-compat", version = "6.0.0", features = ["html_reports"] }
+cfg-if = "1"
 crossbeam-utils = "0.8.21"
 dns-lookup = "4.0"
 flame = "0.2.2"
@@ -268,6 +270,8 @@ md-5 = "0.11"
 memchr = { version = "2.8.1", default-features = false, features = ["alloc"] }
 memmap2 = "0.9.10"
 mt19937 = "3.3"
+num-bigint = "0.4"
+num-rational = "0.4"
 num-complex = "0.4.6"
 num-integer = "0.1.46"
 num-traits = "0.2"

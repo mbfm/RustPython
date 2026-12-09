@@ -2730,6 +2730,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "num-rational"
+version = "0.4.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f83d14da390562dca69fc84082e73e548e1ad308d24accdedd2720017cb37824"
+dependencies = [
+ "num-bigint",
+ "num-integer",
+ "num-traits",
+]
+
+[[package]]
 name = "num-traits"
 version = "0.2.19"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3874,6 +3885,19 @@ dependencies = [
  "rustpython-vm",
  "rustyline",
  "winresource",
+]
+
+[[package]]
+name = "rustpython-bigint"
+version = "0.4.0"
+dependencies = [
+ "cfg-if",
+ "malachite-base",
+ "malachite-bigint",
+ "malachite-q",
+ "num-bigint",
+ "num-rational",
+ "num-traits",
 ]
 
 [[package]]
