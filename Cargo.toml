@@ -10,8 +10,10 @@ repository.workspace = true
 license.workspace = true
 
 [features]
+num-bigint = ["rustpython-vm/num-bigint", "rustpython-stdlib?/num-bigint", "rustpython-capi?/num-bigint"]
+malachite-bigint = ["rustpython-vm/malachite-bigint", "rustpython-stdlib?/malachite-bigint", "rustpython-capi?/malachite-bigint"]
 capi = ["dep:rustpython-capi", "threading"]
-default = ["threading", "stdlib", "stdio", "importlib", "ssl-rustls-aws-lc", "host_env", "mimalloc", "doc", "ucd_3_2_0"]
+default = ["malachite-bigint", "threading", "stdlib", "stdio", "importlib", "ssl-rustls-aws-lc", "host_env", "mimalloc", "doc", "ucd_3_2_0"]
 doc = ["rustpython-vm/doc", "rustpython-stdlib?/doc"]
 mimalloc = ["dep:mimalloc"]
 host_env = ["rustpython-vm/host_env", "rustpython-stdlib?/host_env"]
@@ -38,7 +40,7 @@ ucd_3_2_0 = ["rustpython-stdlib?/ucd_3_2_0"]
 winresource = "0.1"
 
 [dependencies]
-rustpython-capi = { workspace = true, optional = true }
+rustpython-capi = { workspace = true, optional = true, default-features = false }
 rustpython-pylib = { workspace = true, optional = true }
 rustpython-stdlib = { workspace = true, optional = true, default-features = false, features = ["compiler"] }
 rustpython-vm = { workspace = true, features = ["compiler", "gc"] }
@@ -183,8 +185,8 @@ repository = "https://github.com/RustPython/RustPython"
 license = "MIT"
 
 [workspace.dependencies]
-rustpython-bigint = { path = "crates/bigint", version = "0.4.0" }
-rustpython-capi = { path = "crates/capi", version = "0.6.1" }
+rustpython-bigint = { path = "crates/bigint", version = "0.4.0", default-features = false, features = ["num-bigint"] }
+rustpython-capi = { path = "crates/capi", version = "0.6.1", default-features = false }
 rustpython-compiler-core = { path = "crates/compiler-core", version = "0.6.1" }
 rustpython-compiler = { path = "crates/compiler", version = "0.6.1" }
 rustpython-codegen = { path = "crates/codegen", version = "0.6.1" }
@@ -288,7 +290,7 @@ pem-rfc7468 = "1.0"
 pkcs8 = "0.11"
 proc-macro2 = "1.0.105"
 psm = "0.1"
-pymath = { git = "https://github.com/RustPython/pymath.git", rev = "6992bbfc853707545d0fb4b91931a2f36df89abe", features = ["mul_add", "malachite-bigint", "complex"] }
+pymath = { git = "https://github.com/RustPython/pymath.git", rev = "6992bbfc853707545d0fb4b91931a2f36df89abe", features = ["mul_add", "complex"] }
 pyo3 = "0.30"
 quote = "1.0.45"
 radium = "1.1.1"

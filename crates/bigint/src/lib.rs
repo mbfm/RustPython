@@ -1,9 +1,11 @@
 cfg_if::cfg_if! {
-    if #[cfg(all(feature = "num-bigint", not(feature = "malachite-bigint")))] {
+    if #[cfg(feature = "malachite-bigint")] {
+        mod malachite;
+        pub use malachite::*;
+    } else if #[cfg(feature = "num-bigint")] {
         mod num;
         pub use num::*;
     } else {
-        mod malachite;
-        pub use malachite::*;
+        compile_error!("Enable either the malachite-bigint or num-bigint feature");
     }
 }

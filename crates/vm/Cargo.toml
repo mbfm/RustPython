@@ -10,7 +10,9 @@ repository.workspace = true
 license.workspace = true
 
 [features]
-default = ["compiler", "wasmbind", "gc", "host_env", "stdio", "doc"]
+num-bigint = ["rustpython-bigint/num-bigint"]
+malachite-bigint = ["rustpython-bigint/malachite-bigint"]
+default = ["malachite-bigint", "compiler", "wasmbind", "gc", "host_env", "stdio", "doc"]
 doc = ["dep:rustpython-doc", "dep:xz"]
 host_env = ["host_io", "rustpython-host_env/ctypes"]
 # FileIO without unrelated host modules such as ctypes, subprocess and signals.

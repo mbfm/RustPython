@@ -11,6 +11,11 @@ license.workspace = true
 [lib]
 crate-type = ["cdylib", "rlib"]
 
+[features]
+default = ["malachite-bigint"]
+num-bigint = ["rustpython-stdlib/num-bigint"]
+malachite-bigint = ["rustpython-stdlib/malachite-bigint"]
+
 [dependencies]
 bitflags = { workspace = true }
 itertools = { workspace = true }

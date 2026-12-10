@@ -3321,6 +3321,7 @@ dependencies = [
  "libc",
  "libm",
  "malachite-bigint",
+ "num-bigint",
  "num-complex",
  "num-integer",
  "num-traits",
